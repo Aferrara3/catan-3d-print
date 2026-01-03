@@ -1,0 +1,1 @@
+Catan 3d Interlocking Bases: No Magnets, Hidden Tabs, Smooth Water Edges by lawrence26 on Thingiverse: https://www.thingiverse.com/thing:4870502

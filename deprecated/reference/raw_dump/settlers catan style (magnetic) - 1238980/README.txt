@@ -1,0 +1,1 @@
+settlers catan style (magnetic) by Dakanzla on Thingiverse: https://www.thingiverse.com/thing:1238980
